@@ -9,10 +9,12 @@
         //string resultado = helper.ObtenerEtiquetaProducto(12345, "Teclado", 15000);
         //Console.WriteLine(resultado);
 
+
         //Ejemplo ejercicio 2
         //Problema2 p = new Problema2();
         //string resultado = p.CrearResumenVenta(1001, "Mouse", 2, 5000);
         //Console.WriteLine(resultado);
+
 
         //Ejemplo ejercico 3
         //Problema3 p = new Problema3();
@@ -20,23 +22,29 @@
         //string resultado = p.CompararCopias(10, prod);
         //Console.WriteLine(resultado);
 
-        Problema4 p = new Problema4();
-
+        //Problema4 p = new Problema4();
         // Caso normal
-        Console.WriteLine(p.CalcularPromedio(8, 6, 10)); 
+        //Console.WriteLine(p.CalcularPromedio(8, 6, 10)); 
         // resultado esperado→ 8
 
         // Con null
-        Console.WriteLine(p.CalcularPromedio(8, null, 10)); 
+        //Console.WriteLine(p.CalcularPromedio(8, null, 10)); 
         // resultado → 9
 
         // Con valores inválidos
-        Console.WriteLine(p.CalcularPromedio(8, -2, 15)); 
+        //Console.WriteLine(p.CalcularPromedio(8, -2, 15)); 
         // resultdao→ 8
 
         // Todos null
-        Console.WriteLine(p.CalcularPromedio(null, null, null)); 
+        //Console.WriteLine(p.CalcularPromedio(null, null, null)); 
         // resultado→ 0
+
+        //ejemplo ejercicio 5
+        Problema5 p = new Problema5();
+        Sale venta1 = new RetailSale(1000);
+        Sale venta2 = new WholesaleSale(1000);
+        Console.WriteLine(p.ObtenerImporteFinal(venta1)); // 1000
+        Console.WriteLine(p.ObtenerImporteFinal(venta2)); // 900
         }
     }
 }
