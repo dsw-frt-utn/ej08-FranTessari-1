@@ -15,10 +15,28 @@
         //Console.WriteLine(resultado);
 
         //Ejemplo ejercico 3
-        Problema3 p = new Problema3();
-        Product prod = new Product("Original");
-        string resultado = p.CompararCopias(10, prod);
-        Console.WriteLine(resultado);
+        //Problema3 p = new Problema3();
+        //Product prod = new Product("Original");
+        //string resultado = p.CompararCopias(10, prod);
+        //Console.WriteLine(resultado);
+
+        Problema4 p = new Problema4();
+
+        // Caso normal
+        Console.WriteLine(p.CalcularPromedio(8, 6, 10)); 
+        // resultado esperado→ 8
+
+        // Con null
+        Console.WriteLine(p.CalcularPromedio(8, null, 10)); 
+        // resultado → 9
+
+        // Con valores inválidos
+        Console.WriteLine(p.CalcularPromedio(8, -2, 15)); 
+        // resultdao→ 8
+
+        // Todos null
+        Console.WriteLine(p.CalcularPromedio(null, null, null)); 
+        // resultado→ 0
         }
     }
 }
