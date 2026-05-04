@@ -40,11 +40,17 @@
         // resultado→ 0
 
         //ejemplo ejercicio 5
-        Problema5 p = new Problema5();
-        Sale venta1 = new RetailSale(1000);
-        Sale venta2 = new WholesaleSale(1000);
-        Console.WriteLine(p.ObtenerImporteFinal(venta1)); // 1000
-        Console.WriteLine(p.ObtenerImporteFinal(venta2)); // 900
+        //Problema5 p = new Problema5();
+        //Sale venta1 = new RetailSale(1000);
+        //Sale venta2 = new WholesaleSale(1000);
+        //Console.WriteLine(p.ObtenerImporteFinal(venta1)); // 1000
+        //Console.WriteLine(p.ObtenerImporteFinal(venta2)); // 900
+
+
+        //Ejemplo ejercicio 6
+        Problema6 p = new Problema6();
+        Console.WriteLine(p.NormalizarCodigoProducto(" ab 123 x "));
+        Console.WriteLine(p.NormalizarCodigoProducto(null));
         }
     }
 }
